@@ -1836,6 +1836,29 @@
         "fecha": "2026-11-29"
       }
     ],
+    "4": [
+      {
+        "equipo": "A.V. Ripollet",
+        "jugador": "Vlad",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "A.V. Ripollet",
+        "jugador": "Sergio",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "A.V. Ripollet",
+        "jugador": "David Arjona",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-11-29"
+      }
+    ],
     "5": [
       {
         "equipo": "U.E. Sabadellenca",
