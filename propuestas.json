@@ -1818,5 +1818,23 @@
         "fecha": "2026-11-22"
       }
     ]
+  },
+  "11": {
+    "3": [
+      {
+        "equipo": "A.V. L'Ametlla del Vallés",
+        "jugador": "Txap",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "A.V. L'Ametlla del Vallés",
+        "jugador": "Kaña",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-11-29"
+      }
+    ]
   }
 }
