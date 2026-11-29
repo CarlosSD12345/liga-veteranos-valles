@@ -1834,6 +1834,27 @@
         "goles": 1,
         "estado": "aprobado",
         "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "Penya Decano",
+        "jugador": "Denis",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "Penya Decano",
+        "jugador": "Chus",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "Penya Decano",
+        "jugador": "Diego J.",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-11-29"
       }
     ],
     "4": [
