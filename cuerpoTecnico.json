@@ -1,18 +1,10 @@
 {
   "C.F. Cerdanyola": {
-    "entrenador": [
-      "Carlos Sánchez"
-    ],
-    "delegado": [
-      "Yo mismo"
-    ]
+    "entrenador": [],
+    "delegado": []
   },
   "C.F. Can Parellada": {
-    "entrenador": [
-      "Carlos Sanchez"
-    ],
-    "delegado": [
-      "Yo mismo"
-    ]
+    "entrenador": [],
+    "delegado": []
   }
 }
