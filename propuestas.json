@@ -1835,6 +1835,22 @@
         "estado": "aprobado",
         "fecha": "2026-11-29"
       }
+    ],
+    "5": [
+      {
+        "equipo": "U.E. Sabadellenca",
+        "jugador": "Iván Diaz",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "U.E. Sabadellenca",
+        "jugador": "Xavi Molas",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-11-29"
+      }
     ]
   }
 }
