@@ -1836,6 +1836,29 @@
         "fecha": "2026-11-29"
       }
     ],
+    "1": [
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "TEINO",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-11-30"
+      },
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "POVE",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-11-30"
+      },
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "ANICETO",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-11-30"
+      }
+    ],
     "3": [
       {
         "equipo": "A.V. L'Ametlla del Vallés",
