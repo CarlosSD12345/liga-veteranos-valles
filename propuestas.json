@@ -1857,6 +1857,27 @@
         "goles": 2,
         "estado": "aprobado",
         "fecha": "2026-11-30"
+      },
+      {
+        "equipo": "U.E. Castellar",
+        "jugador": "Carlos Anselmo",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-12-01"
+      },
+      {
+        "equipo": "U.E. Castellar",
+        "jugador": "Jose Cabrera",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-01"
+      },
+      {
+        "equipo": "U.E. Castellar",
+        "jugador": "Jaime Perales",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-01"
       }
     ],
     "3": [
