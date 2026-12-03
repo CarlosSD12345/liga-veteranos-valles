@@ -6,5 +6,24 @@
   "C.F. Can Parellada": {
     "entrenador": [],
     "delegado": []
-  }
+  },
+  "C.E. Bigues i Riells": {
+    "entrenador": [],
+    "delegado": []
+  },
+  "A.V. Ripollet": {
+    "entrenador": [
+      "Fco Jose Fuset Casado"
+    ],
+    "delegado": [
+      "Pedro Soria Pardo"
+    ]
+  },
+  "E.F.B Palau Solitá i Plegamans": {
+  "entrenador": ["Xavier Ventura Tantiñà"],
+  "delegado": ["Jaume Ramoneda Cañameras"],
+  "segundoEntrenador": [],
+  "preparadorFisico": [],
+  "fisio": []
+}
 }
