@@ -168,8 +168,25 @@ header { justify-content: center; }
 .ficha-header h2 { margin: 0; color: #2ecc71; font-size: 1.5rem; }
 .ficha-seccion { background-color: #11291e; border: 1px solid #1f4733; border-radius: 10px; padding: 15px; margin-bottom: 15px; }
 .ficha-seccion h3 { margin: 0 0 10px 0; color: #2ecc71; font-size: 1rem; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid #1f4733; padding-bottom: 8px; }
-.ficha-campo p { margin: 5px 0; color: #a3b8af; font-size: 0.9rem; }
-.ficha-campo .campo-nombre { color: white; font-weight: bold; font-size: 1rem; }
+.ficha-campo {
+     background-image: url('fotos-campos/campo-generico.jpg');
+     background-size: cover;
+     background-position: center;
+     position: relative;
+   }
+   .ficha-campo::before {
+     content: '';
+     position: absolute;
+     top: 0; left: 0; right: 0; bottom: 0;
+     background: rgba(11, 29, 21, 0.50);
+     border-radius: 10px;
+   }
+   .ficha-campo > * {
+     position: relative;
+     z-index: 1;
+   }
+   .ficha-campo p { margin: 5px 0; color: #e0e0e0; font-size: 0.9rem; }
+   .ficha-campo .campo-nombre { color: white; font-weight: bold; font-size: 1rem; text-shadow: 1px 1px 3px rgba(0,0,0,0.8); }
 .ficha-contacto-item { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #1f4733; font-size: 0.9rem; }
 .ficha-contacto-item:last-child { border-bottom: none; }
 .ficha-contacto-item .rol { color: #a3b8af; }
