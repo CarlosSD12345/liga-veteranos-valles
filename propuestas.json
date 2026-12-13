@@ -1974,6 +1974,22 @@
     ]
   },
   "12": {
+    "1": [
+      {
+        "equipo": "U.E. Castellar",
+        "jugador": "Jaime Perales",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      },
+      {
+        "equipo": "U.E. Castellar",
+        "jugador": "Ricky Sanchez",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      }
+    ],
     "7": [
       {
         "equipo": "C.F. Can Parellada",
