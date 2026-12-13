@@ -2013,6 +2013,43 @@
         "fecha": "2026-12-13"
       }
     ],
+    "2": [
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "TEINO",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      },
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "CHRIS.D",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      },
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "JAVI ROBLES",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      },
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "JOSE",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      },
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "GUERRERO",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      }
+    ],
     "4": [
       {
         "equipo": "A.V. L'Ametlla del Vallés",
