@@ -1972,5 +1972,30 @@
         "fecha": "2026-11-29"
       }
     ]
+  },
+  "12": {
+    "7": [
+      {
+        "equipo": "C.F. Can Parellada",
+        "jugador": "Javi",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      },
+      {
+        "equipo": "C.F. Can Parellada",
+        "jugador": "Toni",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      },
+      {
+        "equipo": "C.F. Can Parellada",
+        "jugador": "Sergi",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      }
+    ]
   }
 }
