@@ -1974,6 +1974,15 @@
     ]
   },
   "12": {
+    "0": [
+      {
+        "equipo": "C.E. Santa Eulàlia de Ronçana",
+        "jugador": "Manu",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      }
+    ],
     "1": [
       {
         "equipo": "U.E. Castellar",
