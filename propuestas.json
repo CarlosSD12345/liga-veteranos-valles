@@ -1999,6 +1999,15 @@
         "fecha": "2026-12-13"
       }
     ],
+    "4": [
+      {
+        "equipo": "A.V. L'Ametlla del Vallés",
+        "jugador": "Miki",
+        "goles": 4,
+        "estado": "pendiente",
+        "fecha": "2026-12-13"
+      }
+    ],
     "7": [
       {
         "equipo": "C.F. Can Parellada",
