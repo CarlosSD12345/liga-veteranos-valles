@@ -1017,8 +1017,8 @@
     },
     "7": {
       "suspendido": false,
-      "golesLocal": null,
-      "golesVisitante": null,
+      "golesLocal": 3,
+      "golesVisitante": 1,
       "arbitro": "Portoles",
       "campo": "CAN PARELLADA",
       "hora": "08:15",
