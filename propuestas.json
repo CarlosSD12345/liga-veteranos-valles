@@ -1834,6 +1834,13 @@
         "goles": 1,
         "estado": "aprobado",
         "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "C.F. Sant Feliu de Codines",
+        "jugador": "Dany",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-14"
       }
     ],
     "1": [
