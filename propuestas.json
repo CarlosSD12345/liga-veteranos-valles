@@ -1988,6 +1988,13 @@
         "goles": 1,
         "estado": "aprobado",
         "fecha": "2026-12-13"
+      },
+      {
+        "equipo": "C.F. Sant Feliu de Codines",
+        "jugador": "Enric González",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-14"
       }
     ],
     "1": [
