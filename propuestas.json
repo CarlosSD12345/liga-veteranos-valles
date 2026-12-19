@@ -2278,6 +2278,34 @@
         "goles": 2,
         "estado": "aprobado",
         "fecha": "2026-12-13"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Guille Ferrándiz",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Cristian",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Arnau",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Yassin",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
       }
     ],
     "4": [
