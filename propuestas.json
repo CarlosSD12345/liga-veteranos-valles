@@ -922,6 +922,20 @@
         "goles": 1,
         "estado": "aprobado",
         "fecha": "2026-10-25"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "David Martínez",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Óscar Cerbellon",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
       }
     ],
     "1": [
