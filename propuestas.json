@@ -554,6 +554,43 @@
         "fecha": "2026-10-14"
       }
     ],
+    "1": [
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Guille Ferrándiz",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Sergio Racano",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Radu",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Josep",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Propia puerta",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      }
+    ],
     "2": [
       {
         "equipo": "U.E. Canovelles",
