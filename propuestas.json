@@ -1850,6 +1850,13 @@
         "goles": 1,
         "estado": "aprobado",
         "fecha": "2026-11-22"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Guille Ferrándiz",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
       }
     ],
     "3": [
