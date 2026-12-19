@@ -123,6 +123,13 @@
         "goles": 1,
         "estado": "aprobado",
         "fecha": "2026-10-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Radu",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
       }
     ],
     "3": [
