@@ -2064,6 +2064,36 @@
         "fecha": "2026-12-01"
       }
     ],
+    "2": [
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Cristian",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "David Martínez",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Arnau",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Gerard",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      }
+    ],
     "3": [
       {
         "equipo": "A.V. L'Ametlla del Vallés",
