@@ -1401,6 +1401,34 @@
         "goles": 1,
         "estado": "aprobado",
         "fecha": "2026-11-08"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Guille Ferrándiz",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Cristian",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Sergio Racano",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Carlos López",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
       }
     ],
     "2": [
