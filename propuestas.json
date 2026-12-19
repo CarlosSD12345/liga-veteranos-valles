@@ -337,6 +337,34 @@
         "goles": 1,
         "estado": "aprobado",
         "fecha": "2026-11-21"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Raúl Moreno",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Raúl Ortiz",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Albert",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "David Martínez",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-19"
       }
     ],
     "3": [
