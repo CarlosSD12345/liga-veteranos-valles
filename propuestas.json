@@ -2409,6 +2409,36 @@
         "fecha": "2026-12-20"
       }
     ],
+    "3": [
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Carlos López",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "David Martínez",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Josep",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "A.V. Pallejá",
+        "jugador": "Propia puerta",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      }
+    ],
     "4": [
       {
         "equipo": "A.V. L'Ametlla del Vallés",
