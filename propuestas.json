@@ -2306,6 +2306,41 @@
         "goles": 1,
         "estado": "aprobado",
         "fecha": "2026-12-19"
+      },
+      {
+        "equipo": "Penya Decano",
+        "jugador": "Propia Puerta",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "Penya Decano",
+        "jugador": "Denis",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "Penya Decano",
+        "jugador": "Sergio Hermoso",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "Penya Decano",
+        "jugador": "Baena",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "Penya Decano",
+        "jugador": "Diego J.",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
       }
     ],
     "4": [
