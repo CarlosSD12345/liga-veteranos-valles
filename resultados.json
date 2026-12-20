@@ -1110,8 +1110,8 @@
     },
     "6": {
       "suspendido": false,
-      "golesLocal": null,
-      "golesVisitante": null,
+      "golesLocal": 3,
+      "golesVisitante": 0,
       "arbitro": "Salva",
       "campo": "CAMPOAMOR",
       "hora": "08:00",
