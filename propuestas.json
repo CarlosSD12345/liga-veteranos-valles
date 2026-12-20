@@ -2407,6 +2407,29 @@
     ]
   },
   "13": {
+    "0": [
+      {
+        "equipo": "U.E. Castellar",
+        "jugador": "Jaime Perales",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "U.E. Castellar",
+        "jugador": "Jeffrey Peña",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "U.E. Castellar",
+        "jugador": "Ferran Cervera",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      }
+    ],
     "1": [
       {
         "equipo": "E.F.B Palau Solitá i Plegamans",
