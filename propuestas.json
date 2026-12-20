@@ -2425,6 +2425,22 @@
         "fecha": "2026-12-20"
       }
     ],
+    "6": [
+      {
+        "equipo": "U.E. Sabadellenca",
+        "jugador": "Abel",
+        "goles": 2,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "U.E. Sabadellenca",
+        "jugador": "Lolo",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      }
+    ],
     "7": [
       {
         "equipo": "C.E. Santa Eulàlia de Ronçana",
