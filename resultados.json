@@ -1091,9 +1091,9 @@
       "hora": "08:30",
       "fecha": null,
       "amarillasLocal": 0,
-      "amarillasVisitante": 0,
+      "amarillasVisitante": 2,
       "rojasLocal": 0,
-      "rojasVisitante": 0
+      "rojasVisitante": 2
     },
     "5": {
       "suspendido": false,
