@@ -2655,17 +2655,33 @@ if (imgEquipacion) {
 }
 html += '</div>';
 html += '<div class="ficha-seccion">';
-html += '<h3>👥 CUERPO TÉCNICO</h3>';
-  if (ct.entrenador && ct.entrenador.length > 0) {
-    ct.entrenador.forEach(function(ent) {
-      html += '<div class="ficha-ct-item"><span class="rol">🧑‍💼 Entrenador</span><span class="nombre">' + ent + '</span></div>';
-    });
-  }
-  if (ct.delegado && ct.delegado.length > 0) {
-    ct.delegado.forEach(function(del) {
-      html += '<div class="ficha-ct-item"><span class="rol">👔 Delegado</span><span class="nombre">' + del + '</span></div>';
-    });
-  }
+   html += '<h3>👥 CUERPO TÉCNICO</h3>';
+     if (ct.entrenador && ct.entrenador.length > 0) {
+       ct.entrenador.forEach(function(ent) {
+         var fotoEnt = getFotoJugador(ent, nombreCompleto);
+         var fotoHtmlEnt = '';
+         if (fotoEnt) {
+           fotoHtmlEnt = '<img class="ficha-jugador-foto" src="' + fotoEnt.jpg + '" onerror="this.src=\'' + fotoEnt.png + '\'; this.onerror=function(){this.style.display=\'none\';}">';
+         } else {
+           var inicialesEnt = ent.split(' ').map(function(n){return n[0];}).join('').substring(0,2).toUpperCase();
+           fotoHtmlEnt = '<div class="ficha-jugador-iniciales">' + inicialesEnt + '</div>';
+         }
+         html += '<div class="ficha-ct-item">' + fotoHtmlEnt + '<span class="rol">🧑‍💼 Entrenador</span><span class="nombre">' + ent + '</span></div>';
+       });
+     }
+     if (ct.delegado && ct.delegado.length > 0) {
+       ct.delegado.forEach(function(del) {
+         var fotoDel = getFotoJugador(del, nombreCompleto);
+         var fotoHtmlDel = '';
+         if (fotoDel) {
+           fotoHtmlDel = '<img class="ficha-jugador-foto" src="' + fotoDel.jpg + '" onerror="this.src=\'' + fotoDel.png + '\'; this.onerror=function(){this.style.display=\'none\';}">';
+         } else {
+           var inicialesDel = del.split(' ').map(function(n){return n[0];}).join('').substring(0,2).toUpperCase();
+           fotoHtmlDel = '<div class="ficha-jugador-iniciales">' + inicialesDel + '</div>';
+         }
+         html += '<div class="ficha-ct-item">' + fotoHtmlDel + '<span class="rol">👔 Delegado</span><span class="nombre">' + del + '</span></div>';
+       });
+     }
   if ((!ct.entrenador || ct.entrenador.length === 0) && (!ct.delegado || ct.delegado.length === 0)) {
     html += '<p style="color:#a3b8af; font-size:0.9rem;">Sin datos registrados aún.</p>';
   }
