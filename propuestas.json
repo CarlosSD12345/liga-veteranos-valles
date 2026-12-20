@@ -2409,6 +2409,22 @@
         "fecha": "2026-12-20"
       }
     ],
+    "4": [
+      {
+        "equipo": "A.V. L'Ametlla del Vallés",
+        "jugador": "Kaña",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "A.V. L'Ametlla del Vallés",
+        "jugador": "Pedro",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      }
+    ],
     "7": [
       {
         "equipo": "C.E. Santa Eulàlia de Ronçana",
