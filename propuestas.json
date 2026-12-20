@@ -2467,6 +2467,36 @@
         "fecha": "2026-12-20"
       }
     ],
+    "2": [
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "TEINO",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "CHRIS.D",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "JORDI",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "ELIAS",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      }
+    ],
     "3": [
       {
         "equipo": "A.V. Pallejá",
