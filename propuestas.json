@@ -2425,6 +2425,36 @@
         "fecha": "2026-12-20"
       }
     ],
+    "5": [
+      {
+        "equipo": "C.F. Cerdanyola",
+        "jugador": "Pepelu",
+        "goles": 3,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "C.F. Cerdanyola",
+        "jugador": "Cristian",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "C.F. Cerdanyola",
+        "jugador": "Raul Ruiz",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      },
+      {
+        "equipo": "C.F. Cerdanyola",
+        "jugador": "Diego",
+        "goles": 1,
+        "estado": "pendiente",
+        "fecha": "2026-12-20"
+      }
+    ],
     "6": [
       {
         "equipo": "U.E. Sabadellenca",
