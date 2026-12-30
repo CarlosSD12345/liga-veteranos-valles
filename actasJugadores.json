@@ -295,6 +295,37 @@
 { "dorsal": null, "nombre": "Roger Tena Corts", "foto": "Roger Tena Corts.jpg" },
 { "dorsal": 4, "nombre": "Toni Díaz Sitjas", "foto": "Toni Díaz Sitjas.png" },
 { "dorsal": 10, "nombre": "Ubaldo Javier Iriso Ariz", "foto": "Ubaldo Javier Iriso Ariz.jpg" }
+],
+"U.E. Castellar": [
+{ "dorsal": 14, "nombre": "Adrián García Saavedra", "foto": "Adrián García Saavedra.png" },
+{ "dorsal": 4, "nombre": "Adrián Pérez Álvarez", "foto": "Adrián Pérez Álvarez.jpg" },
+{ "dorsal": 2, "nombre": "Alejandro Molina Lerida", "foto": "Alejandro Molina Lerida.png" },
+{ "dorsal": 18, "nombre": "Carlos Anselmo del Pino", "foto": "Carlos Anselmo del Pino.png" },
+{ "dorsal": 25, "nombre": "Christian Fernández Moreno", "foto": "Christian Fernández Moreno.jpg" },
+{ "dorsal": null, "nombre": "Daniel Jara Blanco", "foto": "Daniel Jara Blanco.jpg" },
+{ "dorsal": 10, "nombre": "Diego Tarazona Ortiz", "foto": "Diego Tarazona Ortiz.png" },
+{ "dorsal": 3, "nombre": "Eduardo Anselmo del Pino", "foto": "Eduardo Anselmo del Pino.jpg" },
+{ "dorsal": 16, "nombre": "Fco Javier Lázaro Moya", "foto": "Fco Javier Lázaro Moya.jpg" },
+{ "dorsal": 15, "nombre": "Fernando Cervera Cuenca", "foto": "Fernando Cervera Cuenca.png" },
+{ "dorsal": 18, "nombre": "Fernando Robles Casado", "foto": "Fernando Robles Casado.png" },
+{ "dorsal": 17, "nombre": "Giovani Ivan Vila Perez", "foto": "Giovani Ivan Vila Perez.png" },
+{ "dorsal": 9, "nombre": "Jaime Perales Valero", "foto": "Jaime Perales Valero.png" },
+{ "dorsal": 2, "nombre": "Javier Zarza Bardet", "foto": "Javier Zarza Bardet.jpg" },
+{ "dorsal": 8, "nombre": "Jeffrey Peña Hidalgo", "foto": "Jeffrey Peña Hidalgo.png" },
+{ "dorsal": 13, "nombre": "Jorge Vicente Medina", "foto": "Jorge Vicente Medina.png" },
+{ "dorsal": 24, "nombre": "Jose Antonio Alfaro Fernández", "foto": "Jose Antonio Alfaro Fernández.png" },
+{ "dorsal": 28, "nombre": "José Cabrera López", "foto": "José Cabrera López.png" },
+{ "dorsal": 12, "nombre": "Josep Pérez Gómez Fragoso", "foto": "Josep Pérez Gómez Fragoso.png" },
+{ "dorsal": 5, "nombre": "Manuel Romero Iglesias", "foto": "Manuel Romero Iglesias.png" },
+{ "dorsal": 1, "nombre": "Marcelo Fabián Rosa Madruga", "foto": "Marcelo Fabián Rosa Madruga.png" },
+{ "dorsal": 11, "nombre": "Marcial Salinas Montenegro", "foto": "Marcial Salinas Montenegro.png" },
+{ "dorsal": 20, "nombre": "Marcos Clavería Anaroj", "foto": "Marcos Clavería Anaroj.jpg" },
+{ "dorsal": 24, "nombre": "Ricard Sánchez Asensio", "foto": "Ricard Sánchez Asensio.png" },
+{ "dorsal": 23, "nombre": "Ricardo Castellanos López", "foto": "Ricardo Castellanos López.jpg" },
+{ "dorsal": 4, "nombre": "Rubén Alfaro Jiménez", "foto": "Rubén Alfaro Jiménez.png" },
+{ "dorsal": 26, "nombre": "Sergio Lara González", "foto": "Sergio Lara González.png" },
+{ "dorsal": 6, "nombre": "Xavi Herrero Garzón", "foto": "Xavi Herrero Garzón.jpg" },
+{ "dorsal": 7, "nombre": "Xavier Salvans Castillo", "foto": "Xavier Salvans Castillo.png" }
 ]
   
 }
